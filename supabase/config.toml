@@ -1,0 +1,2 @@
+[functions.flowpal-reminders]
+verify_jwt = false

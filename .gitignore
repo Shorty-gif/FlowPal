@@ -17,3 +17,9 @@ pnpm-debug.log*
 
 # local OS files
 .DS_Store
+
+# Local Netlify folder
+.netlify
+
+# Local Supabase CLI project metadata
+supabase/.temp/
